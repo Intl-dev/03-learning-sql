@@ -17,6 +17,7 @@ This is a learning log, not a finished project. Early exercises will contain mis
 | 07 | Window functions | Not started | |
 | 08 | Creating and changing data | Not started | |
 | 09 | Indexes and performance | Not started | |
+| 10 | Triggers, stored procedures and events | Not started | |
 
 Statuses: Not started, In progress and Done.
 
