@@ -15,3 +15,19 @@ SELECT * FROM "sql-practice".public.t_ontime_reporting WHERE "sql-practice".publ
 I thought, columns use "", and I put "Los Angeles, CA", but it is a string so I still need to use quotation marks, so what would happen if I put single quotation marks? I tried it and the script finally worked YAY!
 
 SELECT * FROM "sql-practice".public.t_ontime_reporting WHERE "ORIGIN_CITY_NAME" = 'Los Angeles, CA'
+
+## 2026-12-21
+
+I executed this query 
+
+select "ORIGIN", "ORIGIN_CITY_NAME", "DEST", "DEST_CITY_NAME" from "sql-practice".public.t_ontime_reporting 
+where "ORIGIN_CITY_NAME" = 'Los Angeles, CA' and "DEST_CITY_NAME" = 'Chicago, IL' or "DEST_CITY_NAME" = 'Detroit, MI'
+
+but it didn't show only the rows where the origin city was Los Angeles, so I tried removing "or "DEST_CITY_NAME" = 'Detroit, MI'" and it worked well again, so then I looked at the results and the rows that didn't have "Los angeles" did have "Detroit". And I realized it was doing
+
+where "ORIGIN_CITY_NAME" = 'Los Angeles, CA' and "DEST_CITY_NAME" = 'Chicago, IL'   OR    "DEST_CITY_NAME" = 'Detroit, MI'
+
+so I tried putting the destiny cities inside brackets so the queries did give the rows where the rows where the origin is Los Angeles and the destiny was Chicago or Detroit
+
+select "ORIGIN", "ORIGIN_CITY_NAME", "DEST", "DEST_CITY_NAME" from "sql-practice".public.t_ontime_reporting 
+where "ORIGIN_CITY_NAME" = 'Los Angeles, CA' and ("DEST_CITY_NAME" = 'Chicago, IL' or "DEST_CITY_NAME" = 'Detroit, MI') git 
