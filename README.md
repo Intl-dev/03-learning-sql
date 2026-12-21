@@ -8,7 +8,7 @@ This is a learning log, not a finished project. Early exercises will contain mis
 
 | # | Topic | Status | Date |
 |---|---|---|---|
-| 01 | SELECT basics | Done | |
+| 01 | SELECT basics | Done | 2026-12-20 |
 | 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL) | In progress | |
 | 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | Not started | |
 | 04 | Joins | Not started | |
