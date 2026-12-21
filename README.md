@@ -8,8 +8,8 @@ This is a learning log, not a finished project. Early exercises will contain mis
 
 | # | Topic | Status | Date |
 |---|---|---|---|
-| 01 | SELECT basics | In progress | |
-| 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL) | Not started | |
+| 01 | SELECT basics | Done | |
+| 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL) | In progress | |
 | 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | Not started | |
 | 04 | Joins | Not started | |
 | 05 | Subqueries and CTEs | Not started | |
