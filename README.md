@@ -6,33 +6,20 @@ This is a learning log, not a finished project. Early exercises will contain mis
 
 ## Progress
 
-| # | Topic | Status | Date |
-|---|---|---|---|
-| 01 | SELECT basics | Done | 2026-12-20 |
-| 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL) | In progress | |
-| 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | Not started | |
-| 04 | Joins | Not started | |
-| 05 | Subqueries and CTEs | Not started | |
-| 06 | Functions and CASE | Not started | |
-| 07 | Window functions | Not started | |
-| 08 | Creating and changing data | Not started | |
-| 09 | Indexes and performance | Not started | |
-| 10 | Triggers, stored procedures and events | Not started | |
+| #  | Topic                                           | Status      | Date       |
+|----|-------------------------------------------------|-------------|------------|
+| 01 | SELECT basics                                   | Done        | 2026-12-20 |
+| 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL)      | In progress |            |
+| 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | Not started |            |
+| 04 | Joins                                           | Not started |            |
+| 05 | Subqueries and CTEs                             | Not started |            |
+| 06 | Functions and CASE                              | Not started |            |
+| 07 | Window functions                                | Not started |            |
+| 08 | Creating and changing data                      | Not started |            |
+| 09 | Indexes and performance                         | Not started |            |
+| 10 | Triggers, stored procedures and events          | Not started |            |
 
 Statuses: Not started, In progress and Done.
-
-## Repo layout
-
-```
-sql-learning/
-  README.md
-  notes/            cheatsheet and mistakes log
-  01-select-basics/ notes.md and exercises.sql
-  02-filtering/
-  ...
-```
-
-Each topic folder has a `notes.md` (what I learned, what confused me) and an `exercises.sql` (the question as a comment, then my query).
 
 ## Tools
 
