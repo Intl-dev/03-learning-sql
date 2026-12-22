@@ -9,8 +9,8 @@ This is a learning log, not a finished project. Early exercises will contain mis
 | #  | Topic                                           | Status      | Date       |
 |----|-------------------------------------------------|-------------|------------|
 | 01 | SELECT basics                                   | Done        | 2026-12-20 |
-| 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL)      | In progress |            |
-| 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | Not started |            |
+| 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL)      | Done        | 2026-12-22 |
+| 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | In progress |            |
 | 04 | Joins                                           | Not started |            |
 | 05 | Subqueries and CTEs                             | Not started |            |
 | 06 | Functions and CASE                              | Not started |            |
@@ -29,8 +29,8 @@ PostgreSQL and DBeaver. I load CSV files with DBeaver's Import Data wizard.
 
 Raw data is not committed. Download it from the links below.
 
-| Dataset | Source | License (as listed) | Downloaded | Used in |
-|---|---|---|---|---|
+| Dataset                                         | Source                                                                                                 | License (as listed)                                                                               | Downloaded | Used in      |
+|-------------------------------------------------|--------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|------------|--------------|
 | Airline On-Time Performance (one month: 2026-1) | [BTS TranStats](https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FGJ&QO_fu146_anzr=b0-gvzr) | US government works, per the [data.gov listing](https://catalog.data.gov/dataset/bts-flight-data) | 2026-12-19 | Topics 01-07 |
 
 - Source: Bureau of Transportation Statistics, Reporting Carrier On-Time Performance (1987-present). Column definitions are on the BTS field list page.
