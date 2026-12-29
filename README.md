@@ -10,8 +10,8 @@ This is a learning log, not a finished project. Early exercises will contain mis
 |----|-------------------------------------------------|-------------|------------|
 | 01 | SELECT basics                                   | Done        | 2026-12-20 |
 | 02 | Filtering (WHERE, IN, BETWEEN, LIKE, NULL)      | Done        | 2026-12-22 |
-| 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | In progress |            |
-| 04 | Joins                                           | Not started |            |
+| 03 | Aggregation (COUNT, SUM, AVG, GROUP BY, HAVING) | Done        | 2026-12-28 |
+| 04 | Joins                                           | In progress |            |
 | 05 | Subqueries and CTEs                             | Not started |            |
 | 06 | Functions and CASE                              | Not started |            |
 | 07 | Window functions                                | Not started |            |
